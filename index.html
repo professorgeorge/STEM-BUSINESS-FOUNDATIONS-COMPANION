@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>The STEM Business Readiness Toolkit — Companion</title>
+<meta name="description" content="Interactive companion to The STEM Business Readiness Toolkit by Babu George, PhD. Explore frameworks, tools, and self-assessments for analytically fluent leadership.">
+<meta name="theme-color" content="#0f0f1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiU1RFTSBCdXNpbmVzcyBSZWFkaW5lc3MgVG9vbGtpdCIsInNob3J0X25hbWUiOiJTVEVNIFRvb2xraXQiLCJzdGFydF91cmwiOiIuIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBmMGYxYSIsInRoZW1lX2NvbG9yIjoiIzBmMGYxYSIsImljb25zIjpbeyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBeE9USWdNVGt5SWlCM2FXUjBhRDBpTVRreUlpQm9aV2xuYUhROUlqRTVNaUlnWm1sc2JEMGlJME01UVRRMFF5SStQSEpsWTNRZ2QybGtkR2c5SWpFNU1pSWdhR1ZwWjJoMFBTSXhPVElpSUhKNFBTSXlOQ0lnWm1sc2JEMGlJekJtTUdZeFlTSXZQanh3WVhSb0lHUTlJazB5TkNBMU5tZ3hORFJoT0NBNElEQWdNQ0F4SURnZ09IWXlOSGd0TVRZaElpQnpkSEp2YTJVOUlpTkRPVUUwTkVNaUlITjBjbTlyWlMxM2FXUjBhRDBpTWlJZ1ptbHNiRDBpYm05dVpTSXZQanh3WVhSb0lHUTlJazB5TkNBeE1EUm9NVFE0SWlCemRISnZhMlU5SWlOdk9ERXhNVFlpSUhOMGNtOXJaUzEzYVdSMGFEMGlNaTR6SWlCbWFXeHNQU0p1YjI1bElpQnZjR0ZqYVhSNVBTSXdMalFpTHo0OGNHRjBhQ0JrUFNKTk5UWWdORFJzTXpJZ016SmdNVFlnTVRZZ01UWWdNVFpJTlRZaUlHWnBiR3c5SWlORE9VRTBORU1pSUc5d1lXTnBkSGs5SWpBdU5pSXZQanh3WVhSb0lHUTlJazAwT0NBeE16WnNOVFlnTlRKaE1UWWdNVFlnTUNBd0lERXRNVFlnTVRaSU5EZ2lJR1pwYkd3OUlpTkRPVUUwTkVNaUlHOXdZV05wZEhrOUlqQXVOaUl2UGp3dmMzWm5QZz09Iiwic2l6ZXMiOiIxOTJ4MTkyIiwidHlwZSI6ImltYWdlL3N2Zyt4bWwifV19">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== RESET & BASE ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f0f1a;--bg2:#161625;--bg3:#1e1e30;--bg4:#282842;
+  --gold:#c9a84c;--gold-dim:#a08438;--gold-bright:#e4c76b;
+  --amber:#d4864a;--teal:#4a9d8e;--coral:#c75c5c;--slate:#8b8fa3;
+  --text:#e8e4dc;--text-dim:#9995a0;--text-bright:#f5f2ec;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  --mono:'JetBrains Mono',monospace;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --ease-out:cubic-bezier(0,0,.2,1);
+  --max-w:1120px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;font-size:16px}
+body{
+  font-family:var(--sans);color:var(--text);background:var(--bg);
+  line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--gold);text-decoration:none;transition:color .2s var(--ease)}
+a:hover{color:var(--gold-bright)}
+::selection{background:var(--gold);color:var(--bg)}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--bg4);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:var(--gold-dim)}
+
+/* ===== GRAIN OVERLAY ===== */
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;
+  opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ===== LOADING SCREEN ===== */
+#loader{
+  position:fixed;inset:0;z-index:10000;background:var(--bg);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;
+  transition:opacity .6s var(--ease),visibility .6s;
+}
+#loader.done{opacity:0;visibility:hidden;pointer-events:none}
+#loader .mark{
+  width:48px;height:48px;border:2px solid var(--bg4);border-top-color:var(--gold);
+  border-radius:50%;animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+#loader p{margin-top:1.5rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--text-dim)}
+
+/* ===== NAVIGATION ===== */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:.85rem 1.5rem;
+  background:rgba(15,15,26,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(201,168,76,.08);
+  transition:transform .3s var(--ease),box-shadow .3s;
+}
+nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,.3)}
+nav.hidden{transform:translateY(-100%)}
+.nav-inner{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-family:var(--serif);font-size:1.1rem;font-weight:600;color:var(--gold);letter-spacing:.02em}
+.nav-brand span{color:var(--text-dim);font-weight:400;font-size:.85rem;margin-left:.5rem}
+.nav-links{display:flex;gap:1.8rem;align-items:center}
+.nav-links a{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-dim);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;padding:4px}
+.nav-toggle span{width:22px;height:1.5px;background:var(--text);transition:all .3s var(--ease)}
+.mobile-menu{
+  display:none;position:fixed;inset:0;z-index:999;background:rgba(15,15,26,.97);
+  padding:5rem 2rem 2rem;overflow-y:auto;
+}
+.mobile-menu.open{display:flex;flex-direction:column;gap:1rem;animation:fadeIn .3s var(--ease)}
+.mobile-menu a{font-family:var(--serif);font-size:1.4rem;color:var(--text-dim);padding:.5rem 0;border-bottom:1px solid var(--bg3)}
+.mobile-menu a:hover{color:var(--gold)}
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+}
+
+/* ===== HERO ===== */
+.hero{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  padding:6rem 1.5rem 4rem;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 70% 50% at 30% 20%,rgba(201,168,76,.06) 0%,transparent 60%),
+    radial-gradient(ellipse 50% 60% at 80% 80%,rgba(74,157,142,.04) 0%,transparent 60%);
+}
+.hero-grid{
+  position:absolute;inset:0;opacity:.04;
+  background-image:
+    linear-gradient(rgba(201,168,76,.3) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(201,168,76,.3) 1px,transparent 1px);
+  background-size:60px 60px;
+  mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,black,transparent);
+  -webkit-mask-image:radial-gradient(ellipse 60% 60% at 50% 50%,black,transparent);
+}
+.hero-content{position:relative;z-index:1;max-width:800px;text-align:center}
+.hero-label{
+  display:inline-block;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:.4rem 1.2rem;
+  border-radius:2rem;margin-bottom:2rem;
+}
+.hero h1{
+  font-family:var(--serif);font-size:clamp(2.4rem,5.5vw,4.2rem);font-weight:700;
+  line-height:1.15;color:var(--text-bright);margin-bottom:1rem;
+}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{
+  font-size:clamp(1rem,2vw,1.2rem);color:var(--text-dim);max-width:580px;
+  margin:0 auto 1rem;line-height:1.65;
+}
+.hero-author{font-family:var(--serif);font-size:1.05rem;color:var(--gold-dim);margin-bottom:2.5rem}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.8rem;border-radius:.35rem;font-size:.82rem;
+  font-weight:500;letter-spacing:.06em;text-transform:uppercase;
+  transition:all .25s var(--ease);
+}
+.btn-primary{background:var(--gold);color:var(--bg);border:1px solid var(--gold)}
+.btn-primary:hover{background:var(--gold-bright);color:var(--bg);border-color:var(--gold-bright);transform:translateY(-1px);box-shadow:0 4px 20px rgba(201,168,76,.25)}
+.btn-ghost{border:1px solid var(--bg4);color:var(--text-dim)}
+.btn-ghost:hover{border-color:var(--gold-dim);color:var(--gold)}
+.scroll-hint{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;
+  color:var(--text-dim);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;
+  animation:float 2.5s ease-in-out infinite;
+}
+.scroll-hint .arrow{width:1px;height:28px;background:linear-gradient(to bottom,var(--gold-dim),transparent)}
+@keyframes float{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+
+/* ===== SECTION HEADERS ===== */
+.section{padding:5rem 1.5rem}
+.section-header{max-width:var(--max-w);margin:0 auto 3rem;text-align:center}
+.section-label{
+  font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:.75rem;display:block;
+}
+.section-title{font-family:var(--serif);font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;color:var(--text-bright);margin-bottom:.75rem}
+.section-desc{color:var(--text-dim);max-width:600px;margin:0 auto;font-size:.95rem}
+
+/* ===== CHAPTER GRID ===== */
+.chapters-wrap{max-width:var(--max-w);margin:0 auto}
+.part-group{margin-bottom:3rem}
+.part-label{
+  font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--teal);margin-bottom:1.25rem;padding-left:.25rem;
+  display:flex;align-items:center;gap:.75rem;
+}
+.part-label::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--bg4),transparent)}
+.chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
+
+.ch-card{
+  background:var(--bg2);border:1px solid var(--bg3);border-radius:.5rem;
+  padding:1.5rem;cursor:pointer;position:relative;overflow:hidden;
+  transition:all .3s var(--ease);
+}
+.ch-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--gold),var(--teal));
+  opacity:0;transition:opacity .3s;
+}
+.ch-card:hover{border-color:var(--bg4);transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.ch-card:hover::before{opacity:1}
+.ch-num{font-family:var(--mono);font-size:.7rem;color:var(--gold-dim);letter-spacing:.1em;margin-bottom:.5rem}
+.ch-title{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--text-bright);margin-bottom:.6rem;line-height:1.3}
+.ch-desc{font-size:.85rem;color:var(--text-dim);line-height:1.6;margin-bottom:.75rem}
+.ch-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.ch-tag{
+  font-size:.65rem;letter-spacing:.05em;padding:.2rem .55rem;
+  border-radius:2rem;background:var(--bg3);color:var(--text-dim);
+}
+.ch-tag.interactive{background:rgba(201,168,76,.12);color:var(--gold)}
+.ch-case{font-size:.75rem;color:var(--text-dim);font-style:italic;margin-top:.65rem;padding-top:.65rem;border-top:1px solid var(--bg3)}
+
+/* ===== CHAPTER DETAIL VIEW ===== */
+.chapter-detail{
+  display:none;position:fixed;inset:0;z-index:2000;
+  background:var(--bg);overflow-y:auto;
+  animation:slideUp .4s var(--ease-out);
+}
+.chapter-detail.open{display:block}
+@keyframes slideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+
+.detail-nav{
+  position:sticky;top:0;z-index:10;
+  padding:.85rem 1.5rem;
+  background:rgba(15,15,26,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--bg3);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.detail-back{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);
+  transition:color .2s;
+}
+.detail-back:hover{color:var(--gold)}
+.detail-back svg{width:16px;height:16px}
+.detail-chapter-nav{display:flex;gap:.5rem}
+.detail-chapter-nav button{
+  padding:.35rem .7rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;
+  border:1px solid var(--bg4);border-radius:.25rem;color:var(--text-dim);transition:all .2s;
+}
+.detail-chapter-nav button:hover{border-color:var(--gold-dim);color:var(--gold)}
+
+.detail-hero{
+  padding:4rem 1.5rem 3rem;text-align:center;
+  background:linear-gradient(180deg,rgba(201,168,76,.04) 0%,transparent 100%);
+}
+.detail-hero .ch-num{font-size:.8rem;margin-bottom:.75rem}
+.detail-hero h2{font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;color:var(--text-bright);margin-bottom:1rem}
+.detail-hero .case-name{font-size:.85rem;color:var(--teal);font-style:italic}
+
+.detail-body{max-width:780px;margin:0 auto;padding:0 1.5rem 4rem}
+
+.detail-section{margin-bottom:3rem}
+.detail-section h3{
+  font-family:var(--serif);font-size:1.35rem;font-weight:600;color:var(--text-bright);
+  margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:1px solid var(--bg3);
+}
+.detail-section p{margin-bottom:1rem;color:var(--text);font-size:.92rem;line-height:1.75}
+.detail-section .highlight{
+  background:var(--bg3);border-left:3px solid var(--gold);
+  padding:1rem 1.25rem;border-radius:0 .35rem .35rem 0;margin:1.25rem 0;
+  font-size:.88rem;color:var(--text-dim);line-height:1.7;
+}
+
+.concept-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.75rem;margin:1rem 0}
+.concept-card{
+  background:var(--bg2);border:1px solid var(--bg3);border-radius:.4rem;padding:1rem;
+  text-align:center;
+}
+.concept-card .icon{font-size:1.6rem;margin-bottom:.5rem}
+.concept-card h4{font-family:var(--serif);font-size:1rem;color:var(--text-bright);margin-bottom:.3rem}
+.concept-card p{font-size:.78rem;color:var(--text-dim);line-height:1.5}
+
+.reflection-box{
+  background:linear-gradient(135deg,var(--bg2),var(--bg3));
+  border:1px solid var(--bg4);border-radius:.5rem;padding:1.5rem;margin:1.5rem 0;
+}
+.reflection-box h4{font-family:var(--serif);font-size:1.05rem;color:var(--gold);margin-bottom:.75rem}
+.reflection-box ol{padding-left:1.25rem}
+.reflection-box li{color:var(--text-dim);font-size:.88rem;margin-bottom:.6rem;line-height:1.6}
+
+.cta-banner{
+  background:linear-gradient(135deg,rgba(201,168,76,.08),rgba(74,157,142,.06));
+  border:1px solid rgba(201,168,76,.15);border-radius:.5rem;
+  padding:2rem;text-align:center;margin:2.5rem 0;
+}
+.cta-banner p{font-family:var(--serif);font-size:1.1rem;color:var(--text);margin-bottom:1rem}
+.cta-banner .btn{font-size:.75rem}
+
+/* ===== INTERACTIVE TOOLS ===== */
+.tool-wrap{
+  background:var(--bg2);border:1px solid var(--bg3);border-radius:.5rem;
+  padding:1.5rem;margin:1.5rem 0;
+}
+.tool-wrap h4{font-family:var(--serif);font-size:1.1rem;color:var(--gold);margin-bottom:.5rem}
+.tool-wrap .tool-desc{font-size:.82rem;color:var(--text-dim);margin-bottom:1.25rem}
+
+/* Growth Visualizer */
+.growth-viz{position:relative}
+.growth-controls{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1rem;align-items:end}
+.control-group{display:flex;flex-direction:column;gap:.3rem}
+.control-group label{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)}
+.control-group input[type=range]{
+  width:180px;height:4px;-webkit-appearance:none;appearance:none;
+  background:var(--bg4);border-radius:2px;outline:none;
+}
+.control-group input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:14px;height:14px;border-radius:50%;
+  background:var(--gold);cursor:pointer;border:2px solid var(--bg);
+}
+.control-group .val{font-family:var(--mono);font-size:.8rem;color:var(--gold)}
+canvas.growth-canvas{width:100%;border-radius:.35rem;background:var(--bg);margin-top:.5rem}
+
+/* Bayesian Calculator */
+.bayes-calc{display:grid;gap:1rem}
+.bayes-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.bayes-field{display:flex;flex-direction:column;gap:.3rem}
+.bayes-field label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim)}
+.bayes-field input{
+  background:var(--bg);border:1px solid var(--bg4);border-radius:.3rem;
+  padding:.5rem .75rem;color:var(--text);font-family:var(--mono);font-size:.85rem;
+  transition:border-color .2s;
+}
+.bayes-field input:focus{outline:none;border-color:var(--gold)}
+.bayes-result{
+  background:var(--bg);border-radius:.4rem;padding:1.25rem;text-align:center;
+}
+.bayes-result .big-num{font-family:var(--serif);font-size:2.8rem;font-weight:700;color:var(--gold)}
+.bayes-result .label{font-size:.75rem;color:var(--text-dim);letter-spacing:.1em;text-transform:uppercase;margin-top:.25rem}
+.bayes-bar{height:24px;background:var(--bg4);border-radius:12px;overflow:hidden;margin-top:.75rem;position:relative}
+.bayes-bar-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));border-radius:12px;transition:width .5s var(--ease)}
+.bayes-bar-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:600;color:var(--bg)}
+.bayes-explain{font-size:.82rem;color:var(--text-dim);line-height:1.6;margin-top:1rem}
+
+/* Correlation Quiz */
+.corr-quiz .scenario{
+  background:var(--bg);border:1px solid var(--bg3);border-radius:.4rem;
+  padding:1.25rem;margin-bottom:1rem;
+}
+.corr-quiz .scenario h5{font-family:var(--serif);font-size:1rem;color:var(--text-bright);margin-bottom:.5rem}
+.corr-quiz .scenario p{font-size:.85rem;color:var(--text-dim);margin-bottom:.75rem;line-height:1.6}
+.corr-quiz .options{display:flex;gap:.5rem;flex-wrap:wrap}
+.corr-quiz .opt-btn{
+  padding:.45rem 1rem;border:1px solid var(--bg4);border-radius:.3rem;
+  font-size:.78rem;color:var(--text-dim);transition:all .2s;
+}
+.corr-quiz .opt-btn:hover{border-color:var(--gold-dim);color:var(--gold)}
+.corr-quiz .opt-btn.correct{border-color:var(--teal);color:var(--teal);background:rgba(74,157,142,.1)}
+.corr-quiz .opt-btn.wrong{border-color:var(--coral);color:var(--coral);background:rgba(199,92,92,.1)}
+.corr-quiz .explanation{
+  font-size:.82rem;color:var(--text-dim);margin-top:.75rem;padding-top:.75rem;
+  border-top:1px solid var(--bg3);line-height:1.6;display:none;
+}
+.corr-quiz .explanation.show{display:block;animation:fadeIn .3s}
+
+/* Assessment Radar */
+.radar-wrap{text-align:center}
+canvas.radar-canvas{max-width:380px;margin:0 auto}
+.radar-sliders{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.6rem;margin-top:1rem;text-align:left}
+.radar-slider{display:flex;align-items:center;gap:.5rem}
+.radar-slider label{font-size:.75rem;color:var(--text-dim);min-width:130px}
+.radar-slider input[type=range]{flex:1;height:3px;-webkit-appearance:none;appearance:none;background:var(--bg4);border-radius:2px}
+.radar-slider input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--gold);cursor:pointer}
+.radar-slider .rv{font-family:var(--mono);font-size:.75rem;color:var(--gold);min-width:20px;text-align:right}
+
+/* p-Value Simulator */
+.pval-sim .sim-controls{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;align-items:end}
+.pval-sim .sim-btn{
+  padding:.5rem 1.2rem;background:var(--gold);color:var(--bg);border-radius:.3rem;
+  font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  transition:all .2s;
+}
+.pval-sim .sim-btn:hover{background:var(--gold-bright);transform:translateY(-1px)}
+.pval-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:.35rem;margin:1rem 0}
+.pval-dot{
+  height:32px;border-radius:.25rem;display:flex;align-items:center;justify-content:center;
+  font-size:.6rem;font-family:var(--mono);font-weight:500;transition:all .2s;
+}
+.pval-dot.sig{background:rgba(199,92,92,.25);color:var(--coral);border:1px solid rgba(199,92,92,.3)}
+.pval-dot.ns{background:var(--bg);color:var(--text-dim);border:1px solid var(--bg3)}
+.pval-summary{font-size:.85rem;color:var(--text);line-height:1.6;margin-top:.75rem}
+.pval-summary strong{color:var(--coral)}
+
+/* ===== ASSESSMENT SECTION ===== */
+.assess-section{background:var(--bg2);border-top:1px solid var(--bg3);border-bottom:1px solid var(--bg3)}
+
+/* ===== FOOTER ===== */
+footer{
+  padding:3rem 1.5rem;text-align:center;
+  border-top:1px solid var(--bg3);
+}
+footer .footer-brand{font-family:var(--serif);font-size:1.2rem;color:var(--gold);margin-bottom:.5rem}
+footer p{font-size:.8rem;color:var(--text-dim)}
+footer .footer-links{display:flex;gap:1.5rem;justify-content:center;margin-top:1rem}
+footer .footer-links a{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim)}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:640px){
+  .section{padding:3rem 1rem}
+  .chapter-grid{grid-template-columns:1fr}
+  .hero{padding:5rem 1rem 3rem}
+  .detail-body{padding:0 1rem 3rem}
+  .growth-controls{flex-direction:column}
+  .control-group input[type=range]{width:100%}
+  .bayes-inputs{grid-template-columns:1fr}
+  .detail-chapter-nav{display:none}
+  .concept-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader"><div class="mark"></div><p>Loading Toolkit</p></div>
+
+<!-- NAVIGATION -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand" onclick="goHome(event)">STEM Toolkit <span>Companion</span></a>
+    <div class="nav-links">
+      <a href="#chapters" onclick="goHome(event)">Chapters</a>
+      <a href="#assessment" onclick="scrollToAssess(event)">Self-Assessment</a>
+      <a href="#" class="btn btn-primary" style="padding:.45rem 1rem;font-size:.7rem" onclick="scrollToBook(event)">Get the Book</a>
+    </div>
+    <button class="nav-toggle" onclick="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#chapters" onclick="closeMobileAndGo(event,'home')">Chapters</a>
+  <a href="#assessment" onclick="closeMobileAndGo(event,'assess')">Self-Assessment</a>
+  <a href="#" onclick="closeMobileAndGo(event,'book')">Get the Book</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-grid"></div>
+  <div class="hero-content reveal">
+    <div class="hero-label">Interactive Companion</div>
+    <h1>The STEM Business<br>Readiness <em>Toolkit</em></h1>
+    <p class="hero-sub">Explore interactive frameworks, self-assessments, and analytical tools that bring each chapter to life.</p>
+    <p class="hero-author">Babu George, PhD</p>
+    <div class="hero-actions">
+      <a href="#chapters" class="btn btn-primary">Explore Chapters</a>
+      <a href="#assessment" class="btn btn-ghost" onclick="scrollToAssess(event)">Self-Assessment</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="arrow"></div>
+    Scroll to explore
+  </div>
+</section>
+
+<!-- CHAPTERS OVERVIEW -->
+<section class="section" id="chapters">
+  <div class="section-header reveal">
+    <span class="section-label">17 Chapters + Case Studies</span>
+    <h2 class="section-title">Your Analytical Toolkit</h2>
+    <p class="section-desc">Each chapter builds a distinct capability. Together they form the integrated STEM thinking that modern leadership demands.</p>
+  </div>
+  <div class="chapters-wrap" id="chapterGrid"></div>
+</section>
+
+<!-- SELF ASSESSMENT -->
+<section class="section assess-section" id="assessment">
+  <div class="section-header reveal">
+    <span class="section-label">Know Where You Stand</span>
+    <h2 class="section-title">STEM Readiness Self-Assessment</h2>
+    <p class="section-desc">Rate your current confidence across the book's five core dimensions. This isn't a test; it's a starting point for focused development.</p>
+  </div>
+  <div style="max-width:650px;margin:0 auto" class="reveal">
+    <div class="tool-wrap">
+      <div class="radar-wrap">
+        <canvas class="radar-canvas" id="radarCanvas" width="380" height="380"></canvas>
+      </div>
+      <div class="radar-sliders" id="radarSliders"></div>
+      <div class="highlight" style="margin-top:1.25rem;text-align:center">
+        <p style="margin:0;font-size:.85rem">The book develops all five dimensions through 17 chapters of frameworks, cases, and exercises. Your lowest-scoring dimension is where to start reading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK CTA -->
+<section class="section" id="bookCta">
+  <div style="max-width:600px;margin:0 auto;text-align:center" class="reveal">
+    <span class="section-label">Ready to Build Analytical Fluency?</span>
+    <h2 class="section-title" style="margin-bottom:1rem">Get the Book</h2>
+    <p style="color:var(--text-dim);font-size:.95rem;margin-bottom:1.5rem;line-height:1.7">
+      This companion site introduces the frameworks. The book delivers the full analytical depth: 17 chapters of conceptual foundations, 17 realistic case studies with discussion questions, quantitative exercises, and a cumulative integration that turns individual tools into leadership capability.
+    </p>
+    <p style="color:var(--text-dim);font-size:.85rem;margin-bottom:2rem">
+      <strong style="color:var(--text)">The STEM Business Readiness Toolkit</strong><br>
+      <em>Using scientific, data-driven approaches in business and management</em><br>
+      Babu George, PhD
+    </p>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-brand">STEM Business Readiness Toolkit</p>
+  <p>&copy; 2026 Babu George, PhD. Companion site for educational use.</p>
+  <div class="footer-links">
+    <a href="#top" onclick="goHome(event)">Home</a>
+    <a href="#chapters" onclick="goHome(event)">Chapters</a>
+    <a href="#assessment" onclick="scrollToAssess(event)">Assessment</a>
+  </div>
+</footer>
+
+<!-- CHAPTER DETAIL PANEL -->
+<div class="chapter-detail" id="chapterDetail"></div>
+
+<script>
+// ===== DATA =====
+const CHAPTERS = [
+  {
+    num:1, title:"Why Business Leaders Need STEM Thinking",
+    part:"Part I: Analytical Foundations", partIdx:1,
+    case_:"Kelford Health Systems and the Patient Portal Disaster",
+    desc:"The growing gap between how businesses operate and how leaders think. Why analytical fluency, not technical expertise, is what modern leadership demands.",
+    tags:["Analytical Fluency","Technical vs. Business Thinking","Communication Gap"],
+    concepts:[
+      {icon:"🔬",t:"Analytical Fluency",d:"Not expertise, but the ability to reason about technical problems"},
+      {icon:"🧠",t:"Two Modes of Thinking",d:"Business intuition vs. systematic, first-principles reasoning"},
+      {icon:"🌉",t:"Bridging the Divide",d:"Speaking both technical and business languages fluently"},
+      {icon:"📊",t:"Evaluating Claims",d:"Asking the right questions about models, vendors, and proposals"}
+    ],
+    overview:"Every year, billions of dollars in value are destroyed by leaders who cannot evaluate the technical work their organizations depend on. Not because they lack intelligence or experience, but because the analytical demands of leadership have outpaced what traditional business education provides. This chapter draws the map for the rest of the book: what STEM thinking is, why it matters, and how it differs from (and complements) conventional business judgment.",
+    reflection:["Think about a recent technology decision at your organization. Could you independently evaluate the technical claims behind it?","When was the last time you sat in a meeting where data was presented and you couldn't assess whether the analysis was sound?","What's the costliest mistake you've seen that resulted from a leader not understanding a technical concept?"],
+    hasInteractive:false
+  },
+  {
+    num:2, title:"Systems Thinking as Management Philosophy",
+    part:"Part I: Analytical Foundations", partIdx:1,
+    case_:"Pinnfield Foods and the Efficiency Spiral",
+    desc:"Why optimizing parts often degrades the whole. Feedback loops, delays, emergence, and the cascade failures that linear thinking cannot predict.",
+    tags:["Feedback Loops","Emergence","Unintended Consequences"],
+    concepts:[
+      {icon:"🔄",t:"Feedback Loops",d:"Reinforcing loops amplify; balancing loops stabilize"},
+      {icon:"⏱️",t:"Delays",d:"Effects that arrive long after causes, hiding consequences"},
+      {icon:"🌊",t:"Emergence",d:"System behaviors that no component produces alone"},
+      {icon:"⚙️",t:"Local vs. Global",d:"Department optimization that worsens overall performance"}
+    ],
+    overview:"Knight Capital lost $440 million in 45 minutes because its leaders thought about software deployment as a discrete task rather than a complex system with interconnected failure modes. This chapter introduces the systems perspective: how feedback loops create counterintuitive dynamics, how delays hide consequences until they compound, and why the most dangerous business failures are almost always systems failures. The framework here underlies every subsequent chapter.",
+    reflection:["Identify a reinforcing feedback loop and a balancing feedback loop in your organization. Which is stronger?","Describe a situation where fixing one problem created a new problem somewhere else in the system.","What delays exist between your strategic decisions and their observable consequences?"],
+    hasInteractive:false
+  },
+  {
+    num:3, title:"Numbers That Matter",
+    part:"Part II: Quantitative Reasoning", partIdx:2,
+    case_:"Ridgepoint Capital and the Brevell Analytics Acquisition",
+    desc:"Fermi estimation, order-of-magnitude reasoning, and the critical difference between precision and accuracy. When rough calculations outperform detailed models.",
+    tags:["Fermi Estimation","Orders of Magnitude","Precision vs. Accuracy"],
+    concepts:[
+      {icon:"🎯",t:"Precision ≠ Accuracy",d:"A forecast to two decimals can be wildly wrong"},
+      {icon:"📐",t:"Fermi Estimation",d:"Useful approximate answers from reasonable assumptions"},
+      {icon:"🔢",t:"Orders of Magnitude",d:"Is this thousands, millions, or billions?"},
+      {icon:"✓",t:"Sanity Checks",d:"Catching nonsense before it becomes a decision"}
+    ],
+    overview:"Theranos claimed its device could run over 200 tests from a single drop of blood. To anyone who did the math on minimum sample volumes per assay, the claim was immediately suspect. But most people evaluating Theranos didn't do the math. This chapter develops quantitative intuition: the ability to estimate magnitudes, check whether claims make sense, distinguish real precision from false precision, and use rough calculation as a leadership tool.",
+    reflection:["Estimate, within an order of magnitude, your company's annual revenue per employee. Now look it up. How close were you?","When was the last time a number in a presentation struck you as implausible, and you said nothing?","Pick a major initiative at your organization and try a Fermi estimate of its true total cost, including hidden costs."],
+    hasInteractive:false
+  },
+  {
+    num:4, title:"Understanding Change and Growth",
+    part:"Part II: Quantitative Reasoning", partIdx:2,
+    case_:"Foxtide Learning and the Growth Curve Trap",
+    desc:"Exponential growth, compounding effects, S-curves, and why human intuition systematically misjudges non-linear change.",
+    tags:["Exponential Growth","Compounding","S-Curves","Interactive Tool"],
+    concepts:[
+      {icon:"📈",t:"Exponential Growth",d:"Small rates produce staggering outcomes over time"},
+      {icon:"🔁",t:"Compounding",d:"Growth on growth: revenue, debt, technical debt, network effects"},
+      {icon:"🪜",t:"S-Curves",d:"Growth that accelerates, then saturates, then plateaus"},
+      {icon:"📏",t:"Rule of 72",d:"Divide 72 by growth rate to find doubling time"}
+    ],
+    overview:"When COVID-19 cases were doubling every three days in March 2020, 1,000 cases looked trivial. But anyone who understood exponential growth knew a catastrophe was weeks away. This chapter builds your intuition for non-linear patterns: why exponential growth is so dangerous to underestimate, how compounding quietly transforms small differences into enormous gaps, and why most real-world growth follows S-curves rather than exponentials.",
+    reflection:["Identify something in your industry that is growing exponentially. What would the world look like if that growth continued for five more years? Ten?","Where is your organization assuming linear growth when the underlying dynamics are exponential?","What constraints will eventually turn your organization's current growth trajectory into an S-curve?"],
+    hasInteractive:"growth"
+  },
+  {
+    num:5, title:"Optimization, Tradeoffs, and Constraints",
+    part:"Part III: Evidence and Inference", partIdx:3,
+    case_:"Veldran Medical Technologies and the Two-Product Problem",
+    desc:"Why you can't optimize everything simultaneously. Binding constraints, opportunity cost, local vs. global optima, and the art of making intelligent tradeoffs.",
+    tags:["Constraints","Tradeoffs","Pareto Efficiency","Portfolio Thinking"],
+    concepts:[
+      {icon:"⚖️",t:"Tradeoffs Are Real",d:"Cheaper, better, faster: pick two, not three"},
+      {icon:"🔗",t:"Binding Constraints",d:"Find the bottleneck; everything else is secondary"},
+      {icon:"🏔️",t:"Local vs. Global",d:"The best nearby option may not be the best option overall"},
+      {icon:"💰",t:"Opportunity Cost",d:"Every dollar spent here is a dollar not spent there"}
+    ],
+    overview:"Target's supply chain was optimized for efficiency: minimal inventory, maximum turns. When a winter storm hit, there was no slack, no buffer, no redundancy. Competitors with less optimized but more resilient supply chains kept shelves stocked. This chapter is about one of the hardest truths in management: you cannot optimize everything simultaneously. Every decision involves tradeoffs, and the art of leadership is navigating them intelligently rather than pretending they don't exist.",
+    reflection:["What is the binding constraint on your team or organization right now? How much of your effort is spent improving non-binding dimensions?","Identify a decision where your organization tried to avoid a tradeoff rather than making one explicitly. What happened?","Where is local optimization in your organization creating global sub-optimization?"],
+    hasInteractive:false
+  },
+  {
+    num:6, title:"Describing and Visualizing Data",
+    part:"Part III: Evidence and Inference", partIdx:3,
+    case_:"Quinmark Hotels and the Dashboard That Hid the Crisis",
+    desc:"Beyond averages: distributions, variation, misleading visualizations, and the critical skill of understanding what numbers actually tell you.",
+    tags:["Distributions","Misleading Charts","Mean vs. Median","Data Narratives"],
+    concepts:[
+      {icon:"📊",t:"Beyond Averages",d:"Mean vs. median, and why the difference matters enormously"},
+      {icon:"📉",t:"Misleading Viz",d:"Truncated axes, cherry-picked windows, and hidden context"},
+      {icon:"🔔",t:"Distributions",d:"Shape, center, and spread tell different stories"},
+      {icon:"📋",t:"Data Narratives",d:"Same data, different stories depending on presentation"}
+    ],
+    overview:"Average household income sounds comfortable at $97,000. Median household income tells a different story at $70,000. That gap reveals something fundamental about how averages deceive. This chapter develops your ability to see through summary statistics to the underlying reality, catch misleading visualizations, and think critically about how data is presented to drive conclusions.",
+    reflection:["Find a dashboard or report you use regularly. What does it show? More importantly, what does it hide?","Recall a data visualization that influenced a decision. Could the same data have been presented to suggest a different conclusion?","What is the most important metric your team tracks? Is it a mean, a median, or something else, and why does the choice matter?"],
+    hasInteractive:false
+  },
+  {
+    num:7, title:"Reasoning Under Uncertainty",
+    part:"Part III: Evidence and Inference", partIdx:3,
+    case_:"Ashgrove Underwriting and the Warehouse Fire Model",
+    desc:"Bayesian thinking, base rates, expected value, risk assessment, and why human intuition about probability is systematically wrong.",
+    tags:["Bayes' Theorem","Base Rates","Expected Value","Interactive Tool"],
+    concepts:[
+      {icon:"🎲",t:"Bayesian Updating",d:"Start with a prior belief; update it with evidence"},
+      {icon:"📊",t:"Base Rate Neglect",d:"Ignoring how common something is distorts your judgment"},
+      {icon:"⚡",t:"Risk = P × C",d:"Probability times consequence, not just one or the other"},
+      {icon:"🔮",t:"Forecasting",d:"Ranges and probabilities, never false precision"}
+    ],
+    overview:"NASA engineers estimated a 1.5% chance of catastrophic failure for the Space Shuttle Columbia. Most people hear '1.5%' and think 'probably fine.' But would you board a plane with a 1 in 67 chance of crashing? This chapter builds your intuition for probability, from base rates and Bayesian reasoning to expected value and Monte Carlo thinking. The goal is not mathematical sophistication but the ability to think clearly when outcomes are uncertain, which is almost always.",
+    reflection:["Think of a prediction your organization made recently. Was it a point estimate or a range? What would have changed if the full uncertainty had been acknowledged?","Identify a situation where base-rate neglect led to a bad decision. What was the base rate that was ignored?","What is your organization's biggest 'low probability, high consequence' risk? How is it being managed?"],
+    hasInteractive:"bayes"
+  },
+  {
+    num:8, title:"Correlation, Causation, and Confounding",
+    part:"Part III: Evidence and Inference", partIdx:3,
+    case_:"Carvell Commerce and the Four Correlations",
+    desc:"Why correlation doesn't imply causation, how confounders create false signals, and the frameworks for thinking clearly about what causes what.",
+    tags:["Confounders","Reverse Causation","Natural Experiments","Interactive Quiz"],
+    concepts:[
+      {icon:"🔀",t:"Correlation ≠ Causation",d:"Moving together doesn't mean one drives the other"},
+      {icon:"👻",t:"Confounders",d:"Hidden variables that create phantom relationships"},
+      {icon:"↩️",t:"Reverse Causation",d:"Sometimes A causes B, sometimes B causes A"},
+      {icon:"🧪",t:"Natural Experiments",d:"Quasi-random events that approximate controlled tests"}
+    ],
+    overview:"Smokers have lower rates of Parkinson's disease. That correlation is real and statistically significant. But smoking doesn't prevent Parkinson's; it kills people before they're old enough to develop it. This chapter tackles the hardest problem in data analysis: figuring out what causes what. You'll learn to spot confounders, recognize reverse causation, understand why randomized experiments are the gold standard, and evaluate causal claims with the skepticism they deserve.",
+    reflection:["Identify a correlation your organization acts on as though it were causal. What confounders might explain the relationship instead?","When was the last time someone in your organization proposed an action based on a correlation without testing the causal mechanism?","Think of a business question that could be answered with an A/B test. Why hasn't your organization run one?"],
+    hasInteractive:"correlation"
+  },
+  {
+    num:9, title:"Statistical Inference and Its Limits",
+    part:"Part III: Evidence and Inference", partIdx:3,
+    case_:"Glenwick Wellness and the Experimentation Engine",
+    desc:"Hypothesis testing, p-values, false discoveries, and the multiple comparisons problem. When 82 A/B tests produce results you shouldn't trust.",
+    tags:["p-Values","Multiple Testing","Effect Sizes","Interactive Simulation"],
+    concepts:[
+      {icon:"📈",t:"Hypothesis Testing",d:"A framework for evaluating whether results are real"},
+      {icon:"⚠️",t:"p-Value Traps",d:"Statistical significance ≠ practical significance"},
+      {icon:"🎯",t:"Multiple Comparisons",d:"Run enough tests and false positives are guaranteed"},
+      {icon:"📏",t:"Effect Sizes",d:"How big is the effect, not just 'is it significant'"}
+    ],
+    overview:"Glenwick Wellness ran 82 A/B tests and found 19 statistically significant results. They shipped 14 of them. But with 82 tests at p < 0.05, roughly 4 would appear significant by chance alone. Some of those shipped 'improvements' were noise, not signal. This chapter demystifies statistical inference: what p-values actually mean, why significance thresholds are arbitrary, how multiple testing inflates false discoveries, and what separates a result that matters from one that just passed a threshold.",
+    reflection:["Does your organization correct for multiple comparisons when running many tests? If not, how many 'significant' findings might be false discoveries?","Think of a statistically significant result that drove a decision. Was the effect size large enough to matter practically?","What is your organization's threshold for acting on evidence? Is it appropriate for the stakes involved?"],
+    hasInteractive:"pvalue"
+  },
+  {
+    num:10, title:"Algorithms and Logic",
+    part:"Part IV: Computation and Data", partIdx:4,
+    case_:"Trelford Marketplace and the Five Algorithms",
+    desc:"What algorithms actually do, how optimization targets shape outcomes, the automation paradox, and why 'the algorithm did what it was told' is exactly the problem.",
+    tags:["Decision Trees","Optimization Targets","Automation Paradox","Algorithmic Bias"],
+    concepts:[
+      {icon:"🌲",t:"Decision Trees",d:"Systematic conditional logic that handles cases"},
+      {icon:"🎯",t:"Optimization Targets",d:"Algorithms optimize what you tell them to, not what you want"},
+      {icon:"🔄",t:"Feedback Loops",d:"Algorithmic outputs shape future inputs"},
+      {icon:"🤖",t:"Automation Paradox",d:"Reliable automation degrades human ability to handle failures"}
+    ],
+    overview:"The UK government used an algorithm to assign exam grades after COVID canceled tests. The algorithm lowered 40% of teacher-predicted grades, disproportionately penalizing students from disadvantaged schools. It did exactly what it was designed to do. The failure was that nobody asked whether what it was designed to do was the right thing. This chapter builds your understanding of algorithmic systems: how they work, what assumptions they embed, and why leaders must ask 'what is this algorithm actually optimizing?' before it's deployed.",
+    reflection:["What algorithms run in your organization? Do you know what they're optimizing for?","Identify an algorithm whose optimization target might diverge from your organization's actual values.","Where does the automation paradox apply in your industry? What skills are eroding because a system is 'usually' right?"],
+    hasInteractive:false
+  },
+  {
+    num:11, title:"Data Structures and Databases",
+    part:"Part IV: Computation and Data", partIdx:4,
+    case_:"Dunwell Financial and the Customer Who Existed in Seven Places",
+    desc:"How data is organized, why fragmented architecture creates business risk, and the governance challenges that determine whether data investments succeed.",
+    tags:["Data Architecture","Integration","Data Quality","Governance"],
+    concepts:[
+      {icon:"🗄️",t:"Data Architecture",d:"How data is structured determines what's possible"},
+      {icon:"🔗",t:"Integration",d:"Point-to-point, hub-and-spoke, or platform migration"},
+      {icon:"✅",t:"Data Quality",d:"Duplication, inconsistency, incompleteness, staleness"},
+      {icon:"👥",t:"Governance",d:"Organizational alignment matters more than technology"}
+    ],
+    overview:"After the Equifax breach exposed 147 million Americans' data, the response revealed something worse: Equifax didn't know where all its customer data was stored. This chapter covers data architecture at the conceptual level: how relational databases work, why fragmented data creates business risk, what integration approaches exist (and their tradeoffs), and why data projects are governance projects with a technical component, not the other way around.",
+    reflection:["If a regulator asked your organization to produce every record associated with a specific customer, how long would it take? How confident would you be in completeness?","How many systems in your organization contain customer data? Do they agree with each other?","Who owns data quality in your organization? If the answer is 'nobody specifically,' what are the consequences?"],
+    hasInteractive:false
+  },
+  {
+    num:12, title:"Data in Decision-Making",
+    part:"Part IV: Computation and Data", partIdx:4,
+    case_:"Mossfield Foods and the Long Road to Data-Informed Decisions",
+    desc:"The analytics value chain from collection to action. Why most organizations fail not at analysis but at the link between analysis and decisions.",
+    tags:["Analytics Maturity","Decision Culture","Descriptive → Prescriptive"],
+    concepts:[
+      {icon:"⛓️",t:"Value Chain",d:"Collection → Processing → Analysis → Action. The weakest link breaks it"},
+      {icon:"📊",t:"Analytics Ladder",d:"Descriptive, then predictive, then prescriptive. In order."},
+      {icon:"🏛️",t:"Decision Culture",d:"Analytics only works if the organization trusts and acts on it"},
+      {icon:"⚠️",t:"Common Mistakes",d:"Analysis paralysis, metric fixation, dashboard proliferation"}
+    ],
+    overview:"Billy Beane revolutionized baseball by using data to identify undervalued players. But the real insight wasn't that data was valuable. It was that data could reveal truth that contradicted conventional wisdom, and that an organization willing to act on data (even uncomfortable data) would outperform organizations that relied on intuition alone. This chapter traces the analytics value chain from collection to action and identifies where most organizations fail: not at analysis, but at the link between analysis and decisions.",
+    reflection:["Where does the analytics value chain break in your organization? Is the bottleneck at data quality, analysis, communication, or action?","Has your organization ever rejected a data-driven recommendation because it contradicted leadership's intuition? What happened?","Is your organization descriptive, predictive, or prescriptive in its analytics maturity? What would it take to move to the next level?"],
+    hasInteractive:false
+  },
+  {
+    num:13, title:"Artificial Intelligence and Machine Learning",
+    part:"Part V: Emerging Technologies", partIdx:5,
+    case_:"Kessell Health Staffing and the Four Models",
+    desc:"How supervised and unsupervised learning actually work, what ML can and cannot do, and a practical framework for evaluating AI proposals.",
+    tags:["Supervised Learning","Model Evaluation","Limitations","Deployment Checklist"],
+    concepts:[
+      {icon:"🧠",t:"How ML Works",d:"Pattern recognition from data, not understanding"},
+      {icon:"📋",t:"Evaluation Framework",d:"Accuracy across subgroups, error costs, explainability"},
+      {icon:"🚧",t:"Hard Limitations",d:"No context, no causation, no novel situations, no values"},
+      {icon:"🤝",t:"Human + Machine",d:"Designing the right division of labor"}
+    ],
+    overview:"Machine learning is powerful, but it has fundamental limitations that no amount of data or computing power will fix. ML systems cannot understand context, reason about causation, handle situations they've never seen, or make value judgments. This chapter gives you the conceptual tools to evaluate ML proposals: what questions to ask, what the deployment checklist looks like, and how to design the right division of labor between algorithmic and human decision-making.",
+    reflection:["Is your organization currently using or evaluating any ML system? Can you articulate what it's optimizing for and what its failure modes are?","For a decision your organization automates, what is the cost of a false positive vs. a false negative? Has anyone done this calculation?","Where should your organization use ML to augment human judgment rather than replace it?"],
+    hasInteractive:false
+  },
+  {
+    num:14, title:"Automation, Robotics, and the Internet of Things",
+    part:"Part V: Emerging Technologies", partIdx:5,
+    case_:"Haldren Precision and the Smart Factory That Wasn't",
+    desc:"Total cost of automation, predictive maintenance, connected products, and the deskilling risk that nobody talks about until it's too late.",
+    tags:["Total Cost","Predictive Maintenance","IoT","Deskilling Risk"],
+    concepts:[
+      {icon:"🏭",t:"Total Cost",d:"Equipment is 30% of automation cost; the rest is hidden"},
+      {icon:"🔧",t:"Predictive Maintenance",d:"When it works, what it misses, and whether it's worth it"},
+      {icon:"📡",t:"Connected Products",d:"Products become services; one-time sales become relationships"},
+      {icon:"👷",t:"Deskilling",d:"Automation erodes the human skills needed when it fails"}
+    ],
+    overview:"Smart factory proposals typically understate costs by 60% or more because they count equipment but not integration, process redesign, training, reduced flexibility, and ongoing maintenance. This chapter provides the frameworks for evaluating automation opportunities honestly: full-cost analysis, criteria for when automation makes sense versus when it doesn't, the real economics of predictive maintenance, and the deskilling risk that organizations ignore at their peril.",
+    reflection:["Think of an automation initiative in your industry. Were all costs accounted for, or were integration, training, and flexibility losses underestimated?","Where does human judgment still add value in your operations that automation would eliminate? What would you lose?","Is there a process in your organization where people's skills have atrophied because 'the system handles it'? What happens when the system fails?"],
+    hasInteractive:false
+  },
+  {
+    num:15, title:"Cybersecurity and Risk in Digital Environments",
+    part:"Part VI: Risk, Responsibility, and Integration", partIdx:6,
+    case_:"Pellworth Financial Services and the Breach That Took Eight Weeks to Find",
+    desc:"Why security is adversarial, why compliance isn't security, and the organizational practices that actually reduce vulnerability.",
+    tags:["Attack Vectors","Compliance ≠ Security","Incident Response","Strategic Enabler"],
+    concepts:[
+      {icon:"🛡️",t:"Adversarial Nature",d:"Attackers adapt; static defenses always decay"},
+      {icon:"🎭",t:"Social Engineering",d:"People, not technology, are the most common entry point"},
+      {icon:"📋",t:"Compliance ≠ Security",d:"Passing audits while remaining deeply vulnerable"},
+      {icon:"🏗️",t:"Security as Strategy",d:"Trust is a competitive advantage, not just a cost center"}
+    ],
+    overview:"Pellworth Financial passed every compliance audit. They had policies, controls, and regular assessments. Then a breach went undetected for eight weeks. This chapter reframes cybersecurity from a technical IT problem to a strategic leadership responsibility. You'll learn why the adversarial nature of security makes it fundamentally different from other business risks, why compliance and security are not the same thing, and how to evaluate whether your organization is genuinely secure or merely compliant.",
+    reflection:["Does your organization conflate compliance with security? What risks does your compliance program not cover?","When was your last incident response tabletop exercise? If the answer is 'never' or 'years ago,' what does that tell you?","How would your organization detect an attacker who was already inside your network? How long would it take?"],
+    hasInteractive:false
+  },
+  {
+    num:16, title:"Ethics, Responsibility, and Technology Leadership",
+    part:"Part VI: Risk, Responsibility, and Integration", partIdx:6,
+    case_:"Greymark Technologies and the Tenant Score That Decided Who Gets a Home",
+    desc:"Why legal compliance is insufficient, how bias enters algorithms, competing fairness definitions, and building ethical review into organizational culture.",
+    tags:["Algorithmic Bias","Contextual Privacy","Fairness Tradeoffs","Ethical Review"],
+    concepts:[
+      {icon:"⚖️",t:"Beyond Compliance",d:"Legal doesn't mean ethical; compliant doesn't mean right"},
+      {icon:"🔍",t:"Algorithmic Bias",d:"Training data, proxy variables, and biased outcomes"},
+      {icon:"🔒",t:"Contextual Privacy",d:"Data use should respect the norms of its original context"},
+      {icon:"🤔",t:"Fairness Tradeoffs",d:"Equal accuracy vs. equal error rates: a values choice, not a math problem"}
+    ],
+    overview:"Greymark built a tenant scoring algorithm that decided who gets housing. It was accurate, efficient, and legal. It also systematically disadvantaged applicants from historically underserved neighborhoods, because the training data reflected decades of discriminatory housing patterns. This chapter addresses the hardest questions in technology leadership: when compliance is insufficient, how bias enters algorithmic systems through data and design choices, and why choosing between competing definitions of fairness is a values judgment that leaders cannot delegate to technicians.",
+    reflection:["Does your organization have an ethical review process for technology deployments? If so, does it have the authority to stop a project?","Identify a data practice at your organization that is legal but might not pass a contextual privacy test. What norms are being violated?","If your organization uses scoring or classification algorithms, do you know whether they perform equally across demographic groups?"],
+    hasInteractive:false
+  },
+  {
+    num:17, title:"Bringing It All Together",
+    part:"Part VI: Risk, Responsibility, and Integration", partIdx:6,
+    case_:"Strake Freight and the Platform Decision",
+    desc:"STEM thinking as an integrated capability. How quantitative reasoning, systems thinking, statistical reasoning, computational thinking, and technology fluency work in concert.",
+    tags:["Integration","Framework Synthesis","Failure Modes","Leadership Development"],
+    concepts:[
+      {icon:"🧩",t:"Five Dimensions",d:"Quantitative, systems, statistical, computational, technology"},
+      {icon:"🔬",t:"Multi-Lens Analysis",d:"Real problems require multiple frameworks working together"},
+      {icon:"⚠️",t:"Failure Modes",d:"Analysis paralysis, false precision, technological solutionism"},
+      {icon:"🗺️",t:"Development Plan",d:"Practice over study; capability through application"}
+    ],
+    overview:"Amazon's HQ2 search revealed which city leaders understood systematic analysis and which thought showmanship would work. This final chapter brings every framework in the book to bear on a single complex problem, demonstrating how quantitative reasoning, systems thinking, statistical reasoning, computational thinking, and technology fluency work as an integrated capability. Real leadership challenges don't arrive labeled by chapter; they require multiple analytical lenses working in concert.",
+    reflection:["Of the five STEM thinking dimensions, which is your strongest? Which is your most consequential gap?","Think of the biggest decision facing your organization right now. Which analytical lens is most important? Which is being neglected?","What is one thing you will do differently in the next 30 days as a result of developing your analytical fluency?"],
+    hasInteractive:false
+  }
+];
+
+const RADAR_DIMS = [
+  {label:"Quantitative Reasoning", short:"Quant"},
+  {label:"Systems Thinking", short:"Systems"},
+  {label:"Statistical Reasoning", short:"Stats"},
+  {label:"Computational Thinking", short:"Comp"},
+  {label:"Technology Fluency", short:"Tech"}
+];
+
+const CORR_SCENARIOS = [
+  {q:"Companies that offer free lunch have 23% higher employee satisfaction scores.",
+   opts:["Causal: free lunch makes employees happier","Likely confounded: companies offering free lunch probably invest in employee experience broadly","Reverse causation: happy employees demand free lunch"],
+   correct:1,
+   explain:"Companies that offer free lunch tend to invest heavily in employee experience across the board: better offices, flexible schedules, competitive pay. The free lunch is a marker of a broader culture, not the cause of satisfaction. Acting on this correlation by adding free lunch alone would likely disappoint."},
+  {q:"Cities with more firefighters per capita have higher rates of fire damage.",
+   opts:["Causal: firefighters cause damage","Likely confounded: cities with more fires hire more firefighters","Coincidence: no real relationship"],
+   correct:1,
+   explain:"Cities that experience more fires need more firefighters. The correlation between firefighters and fire damage exists because a third variable (fire risk, driven by building age, density, climate) drives both. Cutting firefighter headcount would increase damage, not reduce it."},
+  {q:"An A/B test randomly assigned 50,000 users to see a new checkout flow and 50,000 to the original. The new flow had a 4.2% conversion rate vs. 3.8% for the original (p = 0.02).",
+   opts:["Likely causal: random assignment controls for confounders","Likely confounded: users self-selected into the test","Not enough information to judge"],
+   correct:0,
+   explain:"Random assignment is the gold standard for causal inference. Because users were randomly assigned, the groups should be comparable on all characteristics except the checkout flow. The statistically significant difference supports a causal claim that the new flow improves conversion."},
+  {q:"MBA graduates earn 40% more than non-MBA holders ten years after college.",
+   opts:["Causal: the MBA caused the higher earnings","Likely confounded: people who pursue MBAs differ systematically from those who don't","Reverse causation: high earners go back for MBAs"],
+   correct:1,
+   explain:"People who pursue MBAs tend to be ambitious, well-networked, and often already on strong career trajectories. They also often have employer sponsorship (a signal of being valued). The 40% premium reflects both the MBA's value and the selection effect of who gets one. Untangling these requires comparing similar people with and without MBAs, which is much harder than it sounds."}
+];
+
+// ===== RENDER =====
+function renderChapterGrid(){
+  const wrap = document.getElementById('chapterGrid');
+  let currentPart = '';
+  let html = '';
+  CHAPTERS.forEach(ch => {
+    if(ch.part !== currentPart){
+      if(currentPart) html += '</div></div>';
+      currentPart = ch.part;
+      html += `<div class="part-group reveal"><div class="part-label">${ch.part}</div><div class="chapter-grid">`;
+    }
+    const interTag = ch.hasInteractive ? '<span class="ch-tag interactive">✦ Interactive Tool</span>' : '';
+    html += `
+      <div class="ch-card" onclick="openChapter(${ch.num-1})">
+        <div class="ch-num">Chapter ${String(ch.num).padStart(2,'0')}</div>
+        <div class="ch-title">${ch.title}</div>
+        <div class="ch-desc">${ch.desc}</div>
+        <div class="ch-tags">${ch.tags.map(t=>`<span class="ch-tag">${t}</span>`).join('')}${interTag}</div>
+        <div class="ch-case">Case Study: ${ch.case_}</div>
+      </div>`;
+  });
+  html += '</div></div>';
+  wrap.innerHTML = html;
+}
+
+function openChapter(idx){
+  const ch = CHAPTERS[idx];
+  const panel = document.getElementById('chapterDetail');
+  const prevIdx = idx > 0 ? idx - 1 : null;
+  const nextIdx = idx < CHAPTERS.length - 1 ? idx + 1 : null;
+
+  let interactiveHTML = '';
+  if(ch.hasInteractive === 'growth') interactiveHTML = getGrowthTool();
+  else if(ch.hasInteractive === 'bayes') interactiveHTML = getBayesTool();
+  else if(ch.hasInteractive === 'correlation') interactiveHTML = getCorrelationTool();
+  else if(ch.hasInteractive === 'pvalue') interactiveHTML = getPValueTool();
+
+  panel.innerHTML = `
+    <div class="detail-nav">
+      <button class="detail-back" onclick="closeChapter()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        All Chapters
+      </button>
+      <div class="detail-chapter-nav">
+        ${prevIdx !== null ? `<button onclick="openChapter(${prevIdx})">← Ch ${CHAPTERS[prevIdx].num}</button>` : ''}
+        ${nextIdx !== null ? `<button onclick="openChapter(${nextIdx})">Ch ${CHAPTERS[nextIdx].num} →</button>` : ''}
+      </div>
+    </div>
+    <div class="detail-hero">
+      <div class="ch-num">Chapter ${String(ch.num).padStart(2,'0')}</div>
+      <h2>${ch.title}</h2>
+      <div class="case-name">Case Study: ${ch.case_}</div>
+    </div>
+    <div class="detail-body">
+      <div class="detail-section">
+        <h3>Overview</h3>
+        <p>${ch.overview}</p>
+      </div>
+      <div class="detail-section">
+        <h3>Key Concepts</h3>
+        <div class="concept-grid">
+          ${ch.concepts.map(c=>`<div class="concept-card"><div class="icon">${c.icon}</div><h4>${c.t}</h4><p>${c.d}</p></div>`).join('')}
+        </div>
+      </div>
+      ${interactiveHTML ? `<div class="detail-section"><h3>Interactive Tool</h3>${interactiveHTML}</div>` : ''}
+      <div class="detail-section">
+        <div class="reflection-box">
+          <h4>Reflection Questions</h4>
+          <ol>${ch.reflection.map(r=>`<li>${r}</li>`).join('')}</ol>
+        </div>
+      </div>
+      <div class="cta-banner">
+        <p>This overview introduces the concepts. The book delivers the full framework, detailed analysis, and the <em>${ch.case_}</em> case study with discussion questions and quantitative exercises.</p>
+        <a href="#" class="btn btn-primary" onclick="event.preventDefault()">Get the Book</a>
+      </div>
+    </div>`;
+
+  panel.classList.add('open');
+  panel.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+
+  // Init interactive tools after DOM render
+  requestAnimationFrame(() => {
+    if(ch.hasInteractive === 'growth') initGrowthTool();
+    else if(ch.hasInteractive === 'bayes') initBayesTool();
+    else if(ch.hasInteractive === 'correlation') initCorrelationTool();
+    else if(ch.hasInteractive === 'pvalue') initPValueTool();
+  });
+}
+
+function closeChapter(){
+  const panel = document.getElementById('chapterDetail');
+  panel.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ===== INTERACTIVE TOOLS =====
+
+// -- Growth Visualizer --
+function getGrowthTool(){
+  return `<div class="tool-wrap">
+    <h4>Exponential vs. Linear Growth Visualizer</h4>
+    <p class="tool-desc">Adjust the growth rate and time horizon to see how exponential growth diverges from linear growth. Watch how small rate differences compound into enormous gaps.</p>
+    <div class="growth-viz">
+      <div class="growth-controls">
+        <div class="control-group">
+          <label>Growth Rate</label>
+          <input type="range" id="growthRate" min="1" max="25" value="8" oninput="updateGrowth()">
+          <span class="val" id="growthRateVal">8% per period</span>
+        </div>
+        <div class="control-group">
+          <label>Time Periods</label>
+          <input type="range" id="growthPeriods" min="5" max="50" value="20" oninput="updateGrowth()">
+          <span class="val" id="growthPeriodsVal">20 periods</span>
+        </div>
+        <div class="control-group">
+          <label>Starting Value</label>
+          <span class="val">1,000</span>
+        </div>
+      </div>
+      <canvas class="growth-canvas" id="growthCanvas" width="720" height="340"></canvas>
+      <div id="growthInsight" class="highlight" style="margin-top:1rem"></div>
+    </div>
+  </div>`;
+}
+
+function initGrowthTool(){ updateGrowth(); }
+
+function updateGrowth(){
+  const rate = parseInt(document.getElementById('growthRate').value);
+  const periods = parseInt(document.getElementById('growthPeriods').value);
+  document.getElementById('growthRateVal').textContent = rate + '% per period';
+  document.getElementById('growthPeriodsVal').textContent = periods + ' periods';
+
+  const start = 1000;
+  const linData = [], expData = [];
+  const linGrowth = start * (rate / 100);
+  for(let i = 0; i <= periods; i++){
+    linData.push(start + linGrowth * i);
+    expData.push(start * Math.pow(1 + rate/100, i));
+  }
+
+  const canvas = document.getElementById('growthCanvas');
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  canvas.width = w * dpr; canvas.height = h * dpr;
+  ctx.scale(dpr, dpr);
+
+  const pad = {t:20,r:20,b:40,l:65};
+  const cw = w - pad.l - pad.r, ch_ = h - pad.t - pad.b;
+  const maxVal = expData[expData.length-1];
+
+  ctx.clearRect(0,0,w,h);
+
+  // Grid
+  ctx.strokeStyle = 'rgba(255,255,255,0.05)';
+  ctx.lineWidth = 1;
+  for(let i = 0; i <= 4; i++){
+    const y = pad.t + (ch_ / 4) * i;
+    ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+    ctx.fillStyle = '#9995a0';
+    ctx.font = '11px "DM Sans"';
+    ctx.textAlign = 'right';
+    const val = maxVal - (maxVal / 4) * i;
+    ctx.fillText(val >= 1e6 ? (val/1e6).toFixed(1)+'M' : val >= 1e3 ? (val/1e3).toFixed(0)+'K' : val.toFixed(0), pad.l - 8, y + 4);
+  }
+
+  // X axis labels
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#9995a0';
+  const step = periods <= 20 ? 5 : 10;
+  for(let i = 0; i <= periods; i += step){
+    const x = pad.l + (cw / periods) * i;
+    ctx.fillText(i, x, h - pad.b + 20);
+  }
+
+  function toX(i){ return pad.l + (cw / periods) * i; }
+  function toY(v){ return pad.t + ch_ - (v / maxVal) * ch_; }
+
+  // Linear line
+  ctx.beginPath();
+  ctx.strokeStyle = '#4a9d8e';
+  ctx.lineWidth = 2;
+  linData.forEach((v,i) => { i === 0 ? ctx.moveTo(toX(i), toY(v)) : ctx.lineTo(toX(i), toY(v)); });
+  ctx.stroke();
+
+  // Exponential line
+  ctx.beginPath();
+  ctx.strokeStyle = '#c9a84c';
+  ctx.lineWidth = 2.5;
+  expData.forEach((v,i) => { i === 0 ? ctx.moveTo(toX(i), toY(v)) : ctx.lineTo(toX(i), toY(v)); });
+  ctx.stroke();
+
+  // Exponential fill
+  ctx.beginPath();
+  expData.forEach((v,i) => { i === 0 ? ctx.moveTo(toX(i), toY(v)) : ctx.lineTo(toX(i), toY(v)); });
+  ctx.lineTo(toX(periods), toY(0));
+  ctx.lineTo(toX(0), toY(0));
+  ctx.closePath();
+  const grad = ctx.createLinearGradient(0, pad.t, 0, h - pad.b);
+  grad.addColorStop(0, 'rgba(201,168,76,0.15)');
+  grad.addColorStop(1, 'rgba(201,168,76,0)');
+  ctx.fillStyle = grad;
+  ctx.fill();
+
+  // Legend
+  ctx.font = '12px "DM Sans"';
+  ctx.fillStyle = '#c9a84c'; ctx.fillText('● Exponential', w - pad.r - 110, pad.t + 16);
+  ctx.fillStyle = '#4a9d8e'; ctx.fillText('● Linear', w - pad.r - 30, pad.t + 16);
+
+  // Insight
+  const ratio = expData[periods] / linData[periods];
+  const doubling = (72 / rate).toFixed(1);
+  document.getElementById('growthInsight').innerHTML =
+    `At <strong>${rate}%</strong> growth over <strong>${periods}</strong> periods: exponential reaches <strong>${expData[periods] >= 1e6 ? (expData[periods]/1e6).toFixed(1)+'M' : (expData[periods]/1e3).toFixed(1)+'K'}</strong> while linear reaches only <strong>${(linData[periods]/1e3).toFixed(1)}K</strong>. That's a <strong>${ratio.toFixed(1)}x</strong> difference. Doubling time: <strong>${doubling}</strong> periods (Rule of 72).`;
+}
+
+// -- Bayesian Calculator --
+function getBayesTool(){
+  return `<div class="tool-wrap">
+    <h4>Bayesian Probability Calculator</h4>
+    <p class="tool-desc">Enter a base rate, test sensitivity, and false positive rate to see how prior probability transforms posterior probability. Watch base-rate neglect in action.</p>
+    <div class="bayes-calc">
+      <div class="bayes-inputs">
+        <div class="bayes-field">
+          <label>Base Rate (prevalence)</label>
+          <input type="number" id="bayesBase" value="1" min="0.01" max="99" step="0.1" oninput="updateBayes()"> <span style="font-size:.7rem;color:var(--text-dim)">% of population affected</span>
+        </div>
+        <div class="bayes-field">
+          <label>Sensitivity (true positive rate)</label>
+          <input type="number" id="bayesSens" value="95" min="1" max="99.9" step="0.1" oninput="updateBayes()"> <span style="font-size:.7rem;color:var(--text-dim)">% correctly detected</span>
+        </div>
+        <div class="bayes-field">
+          <label>False Positive Rate</label>
+          <input type="number" id="bayesFPR" value="5" min="0.1" max="50" step="0.1" oninput="updateBayes()"> <span style="font-size:.7rem;color:var(--text-dim)">% incorrectly flagged</span>
+        </div>
+      </div>
+      <div class="bayes-result">
+        <div class="big-num" id="bayesPosterior">--</div>
+        <div class="label">Probability it's real given a positive test</div>
+        <div class="bayes-bar"><div class="bayes-bar-fill" id="bayesBar" style="width:0%"></div><div class="bayes-bar-label" id="bayesBarLabel"></div></div>
+      </div>
+      <div class="bayes-explain" id="bayesExplain"></div>
+    </div>
+  </div>`;
+}
+
+function initBayesTool(){ updateBayes(); }
+
+function updateBayes(){
+  const base = parseFloat(document.getElementById('bayesBase').value) / 100;
+  const sens = parseFloat(document.getElementById('bayesSens').value) / 100;
+  const fpr = parseFloat(document.getElementById('bayesFPR').value) / 100;
+
+  if(isNaN(base) || isNaN(sens) || isNaN(fpr)) return;
+
+  const pPosGivenTrue = sens;
+  const pPosGivenFalse = fpr;
+  const pPos = pPosGivenTrue * base + pPosGivenFalse * (1 - base);
+  const posterior = (pPosGivenTrue * base) / pPos;
+  const pct = (posterior * 100);
+
+  document.getElementById('bayesPosterior').textContent = pct.toFixed(1) + '%';
+  document.getElementById('bayesBar').style.width = pct + '%';
+  document.getElementById('bayesBarLabel').textContent = pct.toFixed(1) + '%';
+
+  const pop = 10000;
+  const truePos = Math.round(pop * base);
+  const falsePos = Math.round(pop * (1 - base) * fpr);
+  const totalPos = Math.round(truePos * sens) + falsePos;
+
+  document.getElementById('bayesExplain').innerHTML =
+    `<strong>In a population of ${pop.toLocaleString()}:</strong> ${truePos.toLocaleString()} truly have the condition. Of those, ${Math.round(truePos * sens).toLocaleString()} test positive (true positives). Of the ${(pop - truePos).toLocaleString()} who don't have it, ${falsePos.toLocaleString()} test positive anyway (false positives). So ${totalPos.toLocaleString()} total people test positive, but only ${Math.round(truePos * sens).toLocaleString()} actually have the condition. Most people would guess ${(sens * 100).toFixed(0)}%, but the real answer is <strong>${pct.toFixed(1)}%</strong>. This is base-rate neglect in action.`;
+}
+
+// -- Correlation Quiz --
+function getCorrelationTool(){
+  return `<div class="tool-wrap">
+    <h4>Correlation Spotter</h4>
+    <p class="tool-desc">For each scenario, decide whether the relationship is likely causal, confounded, or something else. Test your ability to think critically about correlations.</p>
+    <div class="corr-quiz" id="corrQuiz"></div>
+  </div>`;
+}
+
+function initCorrelationTool(){
+  const wrap = document.getElementById('corrQuiz');
+  wrap.innerHTML = CORR_SCENARIOS.map((s,i) => `
+    <div class="scenario" id="corrS${i}">
+      <h5>Scenario ${i+1}</h5>
+      <p>${s.q}</p>
+      <div class="options">
+        ${s.opts.map((o,j) => `<button class="opt-btn" onclick="checkCorr(${i},${j})">${o}</button>`).join('')}
+      </div>
+      <div class="explanation" id="corrE${i}">${s.explain}</div>
+    </div>
+  `).join('');
+}
+
+function checkCorr(sIdx, oIdx){
+  const scenario = document.getElementById('corrS' + sIdx);
+  const btns = scenario.querySelectorAll('.opt-btn');
+  btns.forEach((b,i) => {
+    b.disabled = true;
+    if(i === CORR_SCENARIOS[sIdx].correct) b.classList.add('correct');
+    else if(i === oIdx && i !== CORR_SCENARIOS[sIdx].correct) b.classList.add('wrong');
+  });
+  document.getElementById('corrE' + sIdx).classList.add('show');
+}
+
+// -- p-Value Simulator --
+function getPValueTool(){
+  return `<div class="tool-wrap">
+    <h4>Multiple Testing Simulator</h4>
+    <p class="tool-desc">Simulate running many A/B tests when there is <strong>no real effect</strong>. Watch how false positives accumulate at p &lt; 0.05. Each colored cell is a "significant" result that is pure noise.</p>
+    <div class="pval-sim">
+      <div class="sim-controls">
+        <div class="control-group">
+          <label>Number of Tests</label>
+          <input type="range" id="pvalTests" min="10" max="100" value="50" step="10" oninput="document.getElementById('pvalTestsVal').textContent=this.value">
+          <span class="val" id="pvalTestsVal">50</span>
+        </div>
+        <button class="sim-btn" onclick="runPValSim()">Run Simulation</button>
+      </div>
+      <div class="pval-results" id="pvalResults"></div>
+      <div class="pval-summary" id="pvalSummary"></div>
+    </div>
+  </div>`;
+}
+
+function initPValueTool(){ runPValSim(); }
+
+function runPValSim(){
+  const n = parseInt(document.getElementById('pvalTests').value);
+  const wrap = document.getElementById('pvalResults');
+  const pvals = [];
+  for(let i = 0; i < n; i++){
+    // Simulate p-value under null (uniform distribution)
+    pvals.push(Math.random());
+  }
+  const sig = pvals.filter(p => p < 0.05).length;
+
+  wrap.innerHTML = pvals.map((p,i) => {
+    const isSig = p < 0.05;
+    return `<div class="pval-dot ${isSig ? 'sig' : 'ns'}" title="p = ${p.toFixed(3)}">${isSig ? 'p=' + p.toFixed(2) : ''}</div>`;
+  }).join('');
+
+  document.getElementById('pvalSummary').innerHTML =
+    `You ran <strong>${n}</strong> tests with no real effects. <strong>${sig}</strong> came back "significant" at p &lt; 0.05 (expected: ~${(n*0.05).toFixed(0)}). ` +
+    (sig > 0 ? `If you shipped those ${sig} "winning" variants, <strong>every single one would be a false positive</strong>. This is exactly what happens when organizations run many tests without correcting for multiple comparisons.` :
+    `This time, no false positives appeared, but run the simulation again. On average, 5% of null tests will cross the threshold by chance.`);
+}
+
+// ===== RADAR CHART =====
+const radarVals = [5,5,5,5,5];
+
+function initRadar(){
+  const wrap = document.getElementById('radarSliders');
+  wrap.innerHTML = RADAR_DIMS.map((d,i) =>
+    `<div class="radar-slider">
+      <label>${d.label}</label>
+      <input type="range" min="1" max="10" value="5" oninput="radarVals[${i}]=parseInt(this.value);document.getElementById('rv${i}').textContent=this.value;drawRadar()">
+      <span class="rv" id="rv${i}">5</span>
+    </div>`
+  ).join('');
+  drawRadar();
+}
+
+function drawRadar(){
+  const canvas = document.getElementById('radarCanvas');
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const size = 380;
+  canvas.width = size * dpr; canvas.height = size * dpr;
+  canvas.style.width = size + 'px'; canvas.style.height = size + 'px';
+  ctx.scale(dpr, dpr);
+
+  const cx = size/2, cy = size/2, r = 140;
+  const n = 5;
+  const angleStep = (Math.PI * 2) / n;
+  const startAngle = -Math.PI / 2;
+
+  ctx.clearRect(0,0,size,size);
+
+  // Grid rings
+  for(let ring = 1; ring <= 5; ring++){
+    const rr = (r / 5) * ring;
+    ctx.beginPath();
+    for(let i = 0; i <= n; i++){
+      const a = startAngle + angleStep * i;
+      const x = cx + Math.cos(a) * rr;
+      const y = cy + Math.sin(a) * rr;
+      i === 0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+    }
+    ctx.closePath();
+    ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+  }
+
+  // Axis lines
+  for(let i = 0; i < n; i++){
+    const a = startAngle + angleStep * i;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r);
+    ctx.strokeStyle = 'rgba(255,255,255,0.08)';
+    ctx.stroke();
+  }
+
+  // Data polygon
+  ctx.beginPath();
+  for(let i = 0; i <= n; i++){
+    const idx = i % n;
+    const a = startAngle + angleStep * idx;
+    const val = radarVals[idx] / 10;
+    const x = cx + Math.cos(a) * r * val;
+    const y = cy + Math.sin(a) * r * val;
+    i === 0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+  }
+  ctx.closePath();
+  ctx.fillStyle = 'rgba(201,168,76,0.15)';
+  ctx.fill();
+  ctx.strokeStyle = '#c9a84c';
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // Data points
+  for(let i = 0; i < n; i++){
+    const a = startAngle + angleStep * i;
+    const val = radarVals[i] / 10;
+    const x = cx + Math.cos(a) * r * val;
+    const y = cy + Math.sin(a) * r * val;
+    ctx.beginPath();
+    ctx.arc(x, y, 4, 0, Math.PI * 2);
+    ctx.fillStyle = '#c9a84c';
+    ctx.fill();
+    ctx.strokeStyle = '#0f0f1a';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+  }
+
+  // Labels
+  ctx.font = '13px "DM Sans"';
+  ctx.fillStyle = '#e8e4dc';
+  ctx.textAlign = 'center';
+  for(let i = 0; i < n; i++){
+    const a = startAngle + angleStep * i;
+    const lx = cx + Math.cos(a) * (r + 28);
+    const ly = cy + Math.sin(a) * (r + 28);
+    ctx.fillText(RADAR_DIMS[i].short, lx, ly + 4);
+  }
+}
+
+// ===== NAVIGATION LOGIC =====
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('mainNav');
+  const st = window.scrollY;
+  if(st > 60) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+  if(st > lastScroll && st > 200) nav.classList.add('hidden'); else nav.classList.remove('hidden');
+  lastScroll = st;
+});
+
+function goHome(e){
+  e && e.preventDefault();
+  closeChapter();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function scrollToAssess(e){
+  e && e.preventDefault();
+  closeChapter();
+  setTimeout(() => document.getElementById('assessment').scrollIntoView({behavior:'smooth'}), 100);
+}
+function scrollToBook(e){
+  e && e.preventDefault();
+  closeChapter();
+  setTimeout(() => document.getElementById('bookCta').scrollIntoView({behavior:'smooth'}), 100);
+}
+function toggleMobile(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMobileAndGo(e, target){
+  e.preventDefault();
+  document.getElementById('mobileMenu').classList.remove('open');
+  if(target === 'home') goHome();
+  else if(target === 'assess') scrollToAssess();
+  else if(target === 'book') scrollToBook();
+}
+
+// ===== SCROLL REVEAL =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold:0.1, rootMargin:'0px 0px -40px 0px'});
+
+function initReveals(){
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+}
+
+// ===== INIT =====
+window.addEventListener('DOMContentLoaded', () => {
+  renderChapterGrid();
+  initRadar();
+  initReveals();
+
+  // Loader
+  setTimeout(() => document.getElementById('loader').classList.add('done'), 600);
+
+  // Keyboard shortcut to close chapter
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeChapter(); });
+});
+
+// ===== SERVICE WORKER (PWA) =====
+if('serviceWorker' in navigator){
+  // Try external sw.js first (GitHub Pages), fall back to inline blob
+  navigator.serviceWorker.register('./sw.js').catch(() => {
+    const swCode = `const CACHE='stem-toolkit-v1';const URLS=['/'];self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(URLS)));self.skipWaiting()});self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim()});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{const clone=res.clone();caches.open(CACHE).then(c=>c.put(e.request,clone));return res}).catch(()=>caches.match('/'))))});`;
+    const blob = new Blob([swCode], {type:'application/javascript'});
+    navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(()=>{});
+  });
+}
+</script>
+</body>
+</html>
